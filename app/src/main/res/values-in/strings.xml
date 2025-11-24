@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CuacaApp</string>
+    <string name="location">Gajahan</string>
+    <string name="uv_index">Indeks UV</string>
+    <string name="humidity">Kelembapan</string>
+    <string name="wind">Angin</string>
+    <string name="feels_like">Terasa seperti</string>
+    <string name="rain_chance">Hujan Ringan</string>
+    <string name="bring_umbrella">Bawalah Payung!</string>
+    <string name="forecast_hourly">Perkiraan Per Jam</string>
+    <string name="forecast_daily">Perkiraan Harian</string>
+    <string name="pressure">Tekanan</string>
+    <string name="visibility">Visibilitas</string>
+</resources>

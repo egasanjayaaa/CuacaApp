@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="location">Gajahan</string>
+    <string name="uv_index">UV Index</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind">Wind</string>
+    <string name="feels_like">Feels like</string>
+    <string name="rain_chance">Light Rain</string>
+    <string name="bring_umbrella">Bring an Umbrella!</string>
+    <string name="forecast_hourly">Hourly Forecast</string>
+    <string name="forecast_daily">Daily Forecast</string>
+    <string name="pressure">Pressure</string>
+    <string name="visibility">Visibility</string>
+</resources>
